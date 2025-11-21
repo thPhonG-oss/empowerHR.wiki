@@ -24,6 +24,7 @@
 }
 ```
 ### 1.2. Response
+Tạo profile thành công
 - Response: 201 CREATED
 - Response Body:
 ```json
@@ -91,5 +92,12 @@
             ]
         }
     }
+}
+```
+Trường hợp 2: Employee already exists
+```json
+{
+    "code": "1016",
+    "message": "Employee already exists"
 }
 ```
