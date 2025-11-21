@@ -1,6 +1,7 @@
 # Module 1: Profile Management
 
-## API tạo hồ sơ nhân viên
+## 1. API tạo hồ sơ nhân viên
+### 1.1. Request
 - http method: post
 - endpoint: /api/v1/admin/employees
 - Request Body:
@@ -22,6 +23,7 @@
     "roles": ["INTERN"]
 }
 ```
+### 1.2. Response
 - Response: 201 CREATED
 - Response Body:
 ```json
