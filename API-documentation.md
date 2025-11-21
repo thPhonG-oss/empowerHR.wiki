@@ -3,8 +3,8 @@
 ### API tạo hồ sơ nhân viên
 - http method: post
 - endpoint: /api/v1/admin/employees
+- Request Body:
 ```json
-Request Body:
 {
     "employeeName": "Nguyen Thanh Phong",
     "identityCard": "0832041005102",
