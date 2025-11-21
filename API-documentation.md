@@ -4,6 +4,7 @@
 - http method: post
 - endpoint: /api/v1/admin/employees
 ```json
+Request Body:
 {
     "employeeName": "Nguyen Thanh Phong",
     "identityCard": "0832041005102",
