@@ -18,7 +18,7 @@
 
 - Cập nhật schema: migrate => ex: git commit -m "migrate (V1_Initialize_Schema.sql): thêm status (boolean) cho bảng Account"
 ```
-## 2. Workflow
+## 2. Work flow
 
 ```
 main     → branch ổn định, không push trực tiếp
