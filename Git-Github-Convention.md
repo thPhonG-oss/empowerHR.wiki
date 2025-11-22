@@ -1,4 +1,4 @@
-* Quy tắc commit
+#### Quy tắc commit
   <span style="color:red">**type (scope): subjec**</span>
   - Thêm tính năng mới (features): feat => ex: git commit -m "feat (employeeServiceImpl): Thêm function xóa nhân viên theo employeeId"
   - Sửa lỗi: fix => ex: git commit -m "fix (Employee): sửa logic cập nhật bank info của employee"
