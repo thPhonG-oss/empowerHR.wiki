@@ -25,6 +25,8 @@ main     → branch ổn định, không push trực tiếp
 dev      → branch phát triển chung (mỗi ngày update)
 feature/ → mỗi người 1 tính năng = 1 branch riêng
 bugfix/  → sửa lỗi
+hotfix/  → sữa lỗi gấp/ưu tiên
+migrate/ → update schema version
 
 1. Pull code mới nhất từ dev
 2. Tạo branch mới (feature/…)
