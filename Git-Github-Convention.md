@@ -1,4 +1,4 @@
-## Quy tắc commit
+## 1. Quy tắc commit
 ```
 <type> (<scope>): <subject>
 
@@ -18,7 +18,7 @@
 
 - Cập nhật schema: migrate => ex: git commit -m "migrate (V1_Initialize_Schema.sql): thêm status (boolean) cho bảng Account"
 ```
-## Workflow:
+## 2. Workflow
 
 ```
 main     → branch ổn định, không push trực tiếp
