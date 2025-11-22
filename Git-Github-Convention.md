@@ -1,4 +1,4 @@
-*** Quy tắc commit: <type>(<scope>): <subject>
+* Quy tắc commit: "<type>(<scope>): <subject>"
 - Thêm tính năng mới (features): feat => ex: git commit -m "feat (employeeServiceImpl): Thêm function xóa nhân viên theo employeeId"
 - Sửa lỗi: fix => ex: git commit -m "fix (Employee): sửa logic cập nhật bank info của employee"
 - Tài liệu hóa: docs => ex: git commit -m "docs(EmployeeController): thêm annotation @ApiResponse (swagger) vào file EmployeeController.java"
